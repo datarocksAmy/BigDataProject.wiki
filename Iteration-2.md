@@ -19,7 +19,7 @@ The Spark testing was not very accurate with our dataset, only 48.6%.  We will n
 It is also possible to take a picture using the phone's camera and submit it as input to Clarifai and Spark.  We will also improve the UI and the output format for the app in the next iteration.<br><br>
 
 We also worked on Tensor Flow functionality.  For feature extraction: <br><br>
-![](https://github.com/datarocksAmy/BigDataProject/blob/master/Source/featureExtractionProg.JPG)
+![](https://github.com/datarocksAmy/BigDataProject/blob/master/Source/Feature%20Extraction/featureExtractionProg.JPG)
 
 ### There are 3 categories: 
 ### 0: Muse of Missouri
@@ -29,4 +29,4 @@ We also worked on Tensor Flow functionality.  For feature extraction: <br><br>
 ### After each run, we can get one pictures's label + SIFT feature vector.
 
 ### Here's a sample txt file result:
-![](https://github.com/datarocksAmy/BigDataProject/blob/master/Source/featureExtractionProg1.JPG)
+![](https://github.com/datarocksAmy/BigDataProject/blob/master/Source/Feature%20Extraction/featureExtractionProg1.JPG)
