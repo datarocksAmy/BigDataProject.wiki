@@ -21,12 +21,12 @@ It is also possible to take a picture using the phone's camera and submit it as 
 We also worked on Tensor Flow functionality.  For feature extraction: <br><br>
 ![](https://github.com/datarocksAmy/BigDataProject/blob/master/Source/Feature%20Extraction/featureExtractionProg.JPG)
 
-### There are 3 categories: 
-### 0: Muse of Missouri
-### 1: Children's Fountain
-### 2: J.C. Nichols Memorial Fountain
+### 3 categories of label data sets: 
+0: Muse of Missouri
+1: Children's Fountain
+2: J.C. Nichols Memorial Fountain
 
-### After each run, we can get one pictures's label + SIFT feature vector.
+After each run, we can get one pictures's label + SIFT feature vector.
 
-### Here's a sample txt file result:
+## Sample txt file result:
 ![](https://github.com/datarocksAmy/BigDataProject/blob/master/Source/Feature%20Extraction/featureExtractionProg1.JPG)
